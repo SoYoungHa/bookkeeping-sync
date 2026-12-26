@@ -1,0 +1,15 @@
+{
+  "kotlin/kotlin-compiler-embeddable.jar": "67a2e3673765f097725608cc7c843b0d8fdd94bd9af41327211361614aa57d49",
+  "kotlin/kotlin-stdlib.jar": "263bdc679e1f62012db7b091796279b6d71cf36f4797a98ff1ace05835f201c8",
+  "kotlin/kotlin-script-runtime.jar": "d8221f445854f30ac92c248d543609e0ecb5d85bb5ba34c043684b013cb5b897",
+  "kotlin/kotlin-reflect.jar": "3277ac102ae17aad10a55abec75ff5696c8d109790396434b496e75087854203",
+  "kotlin/kotlin-daemon-embeddable.jar": "9401effd82de8606df3289308a275cc1d3573768665ca5edd09dc319c71715f4",
+  "kotlin/trove4j.jar": "c5fd725bffab51846bf3c77db1383c60aaaebfe1b7fe2f00d23fe1b7df0a439d",
+  "kotlin/kotlinx-coroutines-core-jvm.jar": "9860906a1937490bf5f3b06d2f0e10ef451e65b95b269f22daf68a3d1f5065c5",
+  "kotlin/annotations.jar": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+  "kotlin/json.jar": "3cf6cd6892e32e2b4c1c39e0f52f5248a2f5b37646fdfbb79a66b46b618414ed",
+  "zxing.jar": "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82",
+  "platform-35_r02.zip": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
+  "build-tools_r35_windows.zip": "5753c679a1b90bcf6fbc9945a2ce39dfb9e74f1df0831a1e1866ae5b594326f0",
+  "r8.jar": "204b2fc2b0f4e888dc0ef748b58090def1bf4185068d36abbb94841dbc7107a8"
+}

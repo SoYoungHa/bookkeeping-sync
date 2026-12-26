@@ -1,0 +1,23 @@
+# Personal ledger data & raw bills (NEVER commit)
+data/
+bills/
+BOOKKEEPING_GUIDE.md
+MOBILE_DASHBOARD_TODO.md
+
+# Build outputs & downloaded toolchains
+dist/
+.build-tools/
+android/build/
+**/__pycache__/
+*.pyc
+
+# Keys, certificates, databases & binaries
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.db*
+*.apk
+*.idsig
+*.local

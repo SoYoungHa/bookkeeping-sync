@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.ediledger.tests">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <instrumentation android:name="local.ediledger.tests.LedgerTest" android:targetPackage="local.ediledger"/>
+ <application android:label="Ledger emulator checks"/>
+</manifest>

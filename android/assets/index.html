@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>账簿</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+<header>
+  <div class="brand"><span class="seal">账</span><strong id="title">账簿</strong></div>
+  <div class="head-actions">
+    <button type="button" id="eyeBtn" data-do="mask" class="icon-btn" aria-label="隐藏或显示金额" hidden></button>
+    <button type="button" id="link" data-do="sync" class="pill">连接电脑</button>
+  </div>
+</header>
+<main id="main"></main>
+<nav id="tabs" hidden>
+  <button type="button" data-do="home"><svg viewBox="0 0 24 24"><path d="M4 20V11M12 20V4M20 20V8"/></svg>总览</button>
+  <button type="button" data-do="rows"><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-4-2-3 2-3-2-4 2ZM9 8h6M9 13h5"/></svg>账单</button>
+  <button type="button" data-do="accounts"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="M3 10h18M7 15h3"/></svg>账户</button>
+  <button type="button" data-do="sync"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-5l2 2V3M20 8h-5M20 13a8 8 0 0 1-14 5l-2-2v5M4 16h5"/></svg>同步</button>
+</nav>
+</div>
+<div id="mask" hidden><section id="sheet" role="dialog" aria-modal="true" aria-label="账目详情"></section></div>
+<div role="status" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
